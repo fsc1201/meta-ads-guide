@@ -688,3 +688,5 @@ h2.choose { margin-top: 48px; }
 .mu-partners{list-style:none;padding:0;margin:12px 0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
 .mu-partners li{background:#fff;border:1px solid #f0dede;border-radius:14px;padding:14px 16px}
 .mu-partners b{display:block;margin-bottom:4px}.mu-partners span{color:#555;font-size:.95em;line-height:1.5}
+.mu-tour.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 640px) { .mu-tour.c3 { grid-template-columns: 1fr; } }
