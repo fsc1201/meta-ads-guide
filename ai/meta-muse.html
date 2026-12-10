@@ -151,30 +151,35 @@ document.addEventListener('click', function (e) {
   </div>
 
   <h2 id="compare">跟 ChatGPT、Claude、Gemini 差在哪</h2>
-  <p>這幾個都能幫你「把事情做完」，差別主要在<b>定位和最擅長的事</b>，不是誰能做、誰不能做。</p>
-  <div class="mu-vs">
-    <div class="mu-vs-card mu-vs-muse">
-      <div class="mu-vs-head"><span class="mu-logo">M</span><div>Meta Muse<small>比較像「幫你處理生活雜事的私人助理」</small></div></div>
-      <ul>
-        <li>一開始就設計成給一般人用，不用設定、不用學</li>
-        <li>可以直接在 WhatsApp 交代，像傳訊息給朋友</li>
-        <li>有自己的 @muse.ai 信箱，也能幫你打電話</li>
-        <li>主動記住你的習慣，沒問也會提建議</li>
-        <li>跟 Instagram 等 Meta 服務串得順，例如把收藏的食譜 Reels 變購物清單</li>
-      </ul>
-      <p class="mu-best">最適合：訂位、比價、盯特價、追進度、生活大小事</p>
-    </div>
-    <div class="mu-vs-card">
-      <div class="mu-vs-head"><span class="mu-logo alt">AI</span><div>ChatGPT／Claude／Gemini<small>比較像「工作上的全能幫手」</small></div></div>
-      <ul>
-        <li>也有可以在背景執行的 agent 和排程任務</li>
-        <li>寫作、分析資料、寫程式的能力很成熟</li>
-        <li>能處理長文件、報表、簡報這類工作檔案</li>
-        <li>可串接的工具多，例如 Gemini 跟 Google 文件、Gmail 整合深</li>
-        <li>付費方案、企業版選擇多，適合團隊一起用</li>
-      </ul>
-      <p class="mu-best">最適合：寫文案、整理資料、分析報表、做簡報</p>
-    </div>
+  <p>這幾個都能幫你「把事情做完」，差別主要在<b>定位和最擅長的事</b>。依類別整理如下：</p>
+  <div class="mu-table-wrap">
+  <table class="mu-price-table mu-diff">
+    <thead>
+      <tr><th>比較項目</th><th class="hot"><span class="hd"><span class="mu-logo">M</span>Meta Muse</span></th><th><span class="hd"><span class="mu-logo ai-gpt">G</span>ChatGPT</span></th><th><span class="hd"><span class="mu-logo ai-claude">C</span>Claude</span></th><th><span class="hd"><span class="mu-logo ai-gemini">G</span>Gemini</span></th></tr>
+    </thead>
+    <tbody>
+      <tr class="grp"><td colspan="5">🎯 定位</td></tr>
+      <tr><th>一句話形容</th><td class="hot">幫你處理生活雜事的私人助理</td><td>什麼都能聊、什麼都能做的全方位助理</td><td>擅長寫作、分析與寫程式的工作夥伴</td><td>跟 Google 服務串最深的助理</td></tr>
+      <tr><th>最適合</th><td class="hot">訂位、比價、盯特價、追進度</td><td>日常問答、做圖、整理資料</td><td>長文寫作、報表分析、做簡報、寫程式</td><td>Gmail、Google 文件、搜尋相關工作</td></tr>
+
+      <tr class="grp"><td colspan="5">⚙️ 自己把事情做完</td></tr>
+      <tr><th>背景／主動執行</th><td class="hot">背景跑任務，有進度或要你同意才通知</td><td>Dots 主動助理、排程任務</td><td>交辦與排程任務</td><td>Deep Research 等長時間任務</td></tr>
+      <tr><th>操作網頁</th><td class="hot">內建專屬瀏覽器</td><td>內建瀏覽器</td><td>Claude in Chrome</td><td>整合 Google Chrome</td></tr>
+      <tr><th>代辦特色</th><td class="hot">專屬 @muse.ai 信箱、幫你打電話</td><td>健康、理財專區</td><td>連接各種 App 和工具</td><td>Gemini Live 即時語音對話</td></tr>
+
+      <tr class="grp"><td colspan="5">🧠 記憶與使用方式</td></tr>
+      <tr><th>記憶</th><td class="hot">記住你的偏好，主動提建議</td><td>記得過去對話與偏好</td><td>跨對話記憶</td><td>依方案提供個人化記憶</td></tr>
+      <tr><th>在哪裡用</th><td class="hot">Muse App、WhatsApp、網頁</td><td>網頁、手機、電腦 App</td><td>網頁、手機、電腦 App</td><td>網頁、手機 App、Google 服務內</td></tr>
+
+      <tr class="grp"><td colspan="5">💼 工作工具</td></tr>
+      <tr><th>文件與辦公</th><td class="hot">可產出文件、PDF、互動頁面</td><td>Excel、Word、PowerPoint、Google 試算表擴充</td><td>文件、簡報、試算表、Microsoft 365</td><td>Gmail、Google 文件與雲端硬碟</td></tr>
+      <tr><th>寫程式</th><td class="hot">另有開發者用的 Muse Code</td><td>Codex</td><td>Claude Code</td><td>Google 開發者工具</td></tr>
+
+      <tr class="grp"><td colspan="5">💰 價格與地區</td></tr>
+      <tr><th>主力方案</th><td class="hot">Power US$20／月</td><td>Plus US$20／月</td><td>Pro US$20／月</td><td>AI Pro US$19.99／月</td></tr>
+      <tr><th>台灣能用嗎</th><td class="hot"><span class="mu-badge no">尚未開放</span></td><td><span class="mu-badge yes">可以</span></td><td><span class="mu-badge yes">可以</span></td><td><span class="mu-badge yes">可以</span></td></tr>
+    </tbody>
+  </table>
   </div>
   <p class="tip">各家功能更新很快，實際以官方最新說明為準。不少人是兩種都用：生活雜事交給 Muse，工作交給對話型 AI。</p>
 
@@ -211,10 +216,10 @@ document.addEventListener('click', function (e) {
       <tr><th></th><th>免費</th><th>輕量</th><th class="hot">主力方案<span>各家主打</span></th><th>重度使用</th></tr>
     </thead>
     <tbody>
-      <tr><th><span class="mu-logo">M</span>Meta Muse</th><td>免費<b>US$0</b><small>每週有額度</small></td><td class="na">—</td><td class="hot">Power<b>US$20</b><small>每週 5 億代幣</small></td><td>Max<b>US$100</b><small>每週 30 億代幣</small></td></tr>
-      <tr><th><span class="mu-logo ai-gpt">G</span>ChatGPT</th><td>Free<b>US$0</b><small>基本對話</small></td><td>Go<b>US$8</b><small>可能含廣告</small></td><td class="hot">Plus<b>US$20</b><small>含排程任務、Codex</small></td><td>Pro<b>US$100 起</b><small>3 種用量可選</small></td></tr>
-      <tr><th><span class="mu-logo ai-claude">C</span>Claude</th><td>Free<b>US$0</b><small>有用量上限</small></td><td class="na">—</td><td class="hot">Pro<b>US$20</b><small>年繳每月約 US$17</small></td><td><div class="tier">Max<b>US$100</b><small>Pro 的 5 倍用量</small></div><div class="tier">Ultra<b>US$200</b><small>Pro 的 10 倍用量</small></div></td></tr>
-      <tr><th><span class="mu-logo ai-gemini">G</span>Gemini</th><td>免費<b>US$0</b><small>基本功能</small></td><td>AI Plus<b>US$4.99</b><small>入門加值</small></td><td class="hot">AI Pro<b>US$19.99</b><small>年繳 US$199.99</small></td><td><div class="tier">AI Ultra 5x<b>US$99.99</b><small>Pro 的 5 倍用量</small></div><div class="tier">AI Ultra 20x<b>US$199.99</b><small>Pro 的 20 倍用量</small></div></td></tr>
+      <tr><th><span class="hd"><span class="mu-logo">M</span>Meta Muse</span></th><td>免費<b>US$0</b><small>每週有額度</small></td><td class="na">—</td><td class="hot">Power<b>US$20</b><small>每週 5 億代幣</small></td><td>Max<b>US$100</b><small>每週 30 億代幣</small></td></tr>
+      <tr><th><span class="hd"><span class="mu-logo ai-gpt">G</span>ChatGPT</span></th><td>Free<b>US$0</b><small>基本對話</small></td><td>Go<b>US$8</b><small>可能含廣告</small></td><td class="hot">Plus<b>US$20</b><small>含排程任務、Codex</small></td><td>Pro<b>US$100 起</b><small>3 種用量可選</small></td></tr>
+      <tr><th><span class="hd"><span class="mu-logo ai-claude">C</span>Claude</span></th><td>Free<b>US$0</b><small>有用量上限</small></td><td class="na">—</td><td class="hot">Pro<b>US$20</b><small>年繳每月約 US$17</small></td><td><div class="tier">Max<b>US$100</b><small>Pro 的 5 倍用量</small></div><div class="tier">Ultra<b>US$200</b><small>Pro 的 10 倍用量</small></div></td></tr>
+      <tr><th><span class="hd"><span class="mu-logo ai-gemini">G</span>Gemini</span></th><td>免費<b>US$0</b><small>基本功能</small></td><td>AI Plus<b>US$4.99</b><small>入門加值</small></td><td class="hot">AI Pro<b>US$19.99</b><small>年繳 US$199.99</small></td><td><div class="tier">AI Ultra 5x<b>US$99.99</b><small>Pro 的 5 倍用量</small></div><div class="tier">AI Ultra 20x<b>US$199.99</b><small>Pro 的 20 倍用量</small></div></td></tr>
     </tbody>
   </table>
   </div>

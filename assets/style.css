@@ -590,7 +590,7 @@ h2.choose { margin-top: 48px; }
 .mu-price-table tbody tr:last-child th, .mu-price-table tbody tr:last-child td { border-bottom: 0; }
 .mu-price-table thead th { font-size: 14px; color: var(--muted); font-weight: 700; background: var(--soft); }
 .mu-price-table thead th.hot { color: #fff; background: var(--accent); }
-.mu-price-table thead th span { display: block; font-size: 11px; font-weight: 500; opacity: .85; }
+.mu-price-table thead th > span:not(.hd) { display: block; font-size: 11px; font-weight: 500; opacity: .85; }
 .mu-price-table tbody th { white-space: nowrap; font-size: 16px; }
 .mu-price-table tbody th .mu-logo { width: 26px; height: 26px; font-size: 12px; border-radius: 8px; margin-right: 8px; vertical-align: middle; }
 .mu-price-table td b { display: block; font-size: 18px; font-weight: 900; margin: 2px 0; }
@@ -601,6 +601,20 @@ h2.choose { margin-top: 48px; }
 .mu-logo.ai-gpt { background: linear-gradient(135deg, #10a37f, #0b6b54); }
 .mu-logo.ai-claude { background: linear-gradient(135deg, #d97757, #b5502f); }
 .mu-logo.ai-gemini { background: linear-gradient(135deg, #4285f4, #9b72cb 60%, #d96570); }
+
+.mu-diff { min-width: 860px; }
+.mu-diff thead th { color: var(--ink); font-size: 15px; white-space: nowrap; }
+.mu-diff thead .hd { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; opacity: 1; }
+.mu-diff thead .hd .mu-logo { display: inline-grid; place-items: center; }
+.mu-diff thead th .mu-logo { width: 26px; height: 26px; min-width: 26px; font-size: 12px; border-radius: 8px; }
+.mu-diff thead th.hot .mu-logo { box-shadow: 0 0 0 2px rgba(255,255,255,.6); }
+.mu-diff tbody th { font-size: 14px; color: var(--muted); font-weight: 700; width: 120px; white-space: nowrap; }
+.mu-diff td { font-size: 14.5px; line-height: 1.55; }
+.mu-diff tr.grp td { background: var(--soft); font-weight: 800; font-size: 14px; color: var(--ink); padding: 10px 14px; }
+.mu-badge { display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 13px; font-weight: 700; }
+.mu-badge.yes { background: #e3f6ea; color: #13703b; }
+.mu-badge.no { background: #fdeaea; color: #b3141c; }
+@media (prefers-color-scheme: dark) { .mu-badge.yes { background: #123522; color: #7be0a2; } .mu-badge.no { background: #3a1517; color: #ff8a8f; } }
 
 @media (max-width: 960px) { .mu-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) {
