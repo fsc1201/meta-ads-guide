@@ -50,9 +50,9 @@ document.addEventListener('click', function (e) {
   <!-- 邀請卡 -->
   <section class="mu-invite">
     <div class="mu-invite-text">
-      <span class="mu-chip">限時邀請</span>
+      <span class="mu-chip">🇹🇼 台灣已開放・限時邀請</span>
       <h2>用我的邀請碼加入<br>雙方各得 <em>10 億枚</em> Muse 代幣</h2>
-      <p>加入 Muse 後 <b>48 小時內</b>，到「設定」兌換就好。</p>
+      <p>加入 Muse 後 <b>48 小時內</b>，到「設定 → 一般」兌換就好。<br>代幣<b>不會過期</b>，每週免費額度用完後就接著用。</p>
       <div class="mu-code-row">
         <div class="mu-code"><small>邀請碼</small>KRD4FI</div>
         <button class="mu-copy" type="button" data-copy="KRD4FI">複製代碼</button>
@@ -79,15 +79,15 @@ document.addEventListener('click', function (e) {
   <h2 id="email">加入後第一件事：先搶 @muse.ai 信箱名稱</h2>
   <div class="mu-email">
     <div class="mu-email-text">
-      <p class="mu-email-lead">每個人的 Muse 都可以有一個自己的 <b>@muse.ai</b> 信箱，<b>名稱先搶先贏</b>。喜歡的名字被別人拿走就沒了，建議一加入就先設定。</p>
+      <p class="mu-email-lead">每個人的 Muse 都可以有一個自己的 <b>@muse.ai</b> 信箱，<b>名稱先搶先贏</b>，而且<b>設定後就不能再改</b>。喜歡的名字被別人拿走就沒了，建議一加入就先想好、先設定。</p>
       <ol class="mu-email-steps">
-        <li><span class="mu-num">1</span><div><b>跟 Muse 說「幫我設定 email 地址」</b><span>照 App 畫面指示，選你想要的名稱。</span></div></li>
-        <li><span class="mu-num">2</span><div><b>拿到 你的名字@muse.ai</b><span>Muse 就能用這個信箱幫你寄信、收信、追進度。</span></div></li>
-        <li><span class="mu-num">3</span><div><b>到信箱設定改寄件人名稱</b><span>這是對方收信時看到的名字，寄出前先確認。</span></div></li>
+        <li><span class="mu-num">1</span><div><b>跟 Muse 說「幫我建立專屬信箱」</b><span>它會一步步帶你完成設定。</span></div></li>
+        <li><span class="mu-num">2</span><div><b>填好 @muse.ai 前面的名稱和寄件人名字</b><span>名稱送出後無法修改，建議用好記、不含個資的名字。</span></div></li>
+        <li><span class="mu-num">3</span><div><b>驗證你平常用的信箱</b><span>輸入收到的驗證碼。之後從這個信箱寄信或轉信給 Muse，它就知道是你交代的事。</span></div></li>
       </ol>
       <div class="mu-email-tags">
         <span>📩 訂位、問退款、約時間都能交給它寫信</span>
-        <span>🔐 跟你的 Gmail 是分開的，不會讀你的信箱</span>
+        <span>🔐 跟你的 Gmail 分開；建立它不會讓 Muse 讀你的信</span>
         <span>✋ 寄信前會請你確認內容</span>
       </div>
     </div>
@@ -96,14 +96,23 @@ document.addEventListener('click', function (e) {
         <div class="status">9:41</div>
         <div class="mu-chat-head"><span class="mu-logo">M</span><b>Muse</b><small>你的個人 AI 助理</small></div>
         <div class="mu-msgs">
-          <div class="mu-me">幫我設定 email 地址</div>
-          <div class="mu-ai">好的！你想用哪個名稱？</div>
+          <div class="mu-me">幫我建立專屬信箱</div>
+          <div class="mu-ai">好的！想用什麼名稱？<br><small>⚠️ 設定後就不能改喔</small></div>
           <div class="mu-me">yourname</div>
           <div class="mu-ai mu-ok">✓ 設定完成<br><span class="mu-addr">yourname@muse.ai</span></div>
         </div>
       </div>
     </div>
   </div>
+
+  <h2 id="tour">登入後會看到什麼</h2>
+  <div class="mu-tour">
+    <div><span class="mu-tour-ico">💬</span><b>對話</b><span>直接交代事情。第一次使用會先幫你的 Muse 取名字。</span></div>
+    <div><span class="mu-tour-ico">💡</span><b>構想</b><span>不知道能做什麼？這裡有常見用法，點一下就開始。</span></div>
+    <div><span class="mu-tour-ico">🎯</span><b>目標</b><span>設定想培養的習慣或計畫，Muse 會像教練一樣陪你推進。</span></div>
+    <div><span class="mu-tour-ico">🗂️</span><b>空間</b><span>它幫你做好的檔案、網頁都集中放在這裡。</span></div>
+  </div>
+  <p class="tip">也可以串接 Gmail、Google 日曆等常用服務，讓它直接幫你排行程、整理信件。</p>
 
   <h2 id="what">Muse 能做什麼</h2>
   <div class="mu-features">
@@ -177,7 +186,7 @@ document.addEventListener('click', function (e) {
 
       <tr class="grp"><td colspan="5">💰 價格與地區</td></tr>
       <tr><th>主力方案</th><td class="hot">Power US$20／月</td><td>Plus US$20／月</td><td>Pro US$20／月</td><td>AI Pro US$19.99／月</td></tr>
-      <tr><th>台灣能用嗎</th><td class="hot"><span class="mu-badge no">尚未開放</span></td><td><span class="mu-badge yes">可以</span></td><td><span class="mu-badge yes">可以</span></td><td><span class="mu-badge yes">可以</span></td></tr>
+      <tr><th>台灣能用嗎</th><td class="hot"><span class="mu-badge yes">可以（2026/12 開放）</span></td><td><span class="mu-badge yes">可以</span></td><td><span class="mu-badge yes">可以</span></td><td><span class="mu-badge yes">可以</span></td></tr>
     </tbody>
   </table>
   </div>
@@ -203,7 +212,7 @@ document.addEventListener('click', function (e) {
     <div class="mu-plan mu-plan-gift">
       <span class="mu-plan-name">用邀請碼加入</span>
       <div class="mu-price">+10 億</div>
-      <ul><li>等於 Power 方案<b>整整 2 週</b>的額度</li><li>雙方各得一份</li><li>48 小時內兌換</li></ul>
+      <ul><li>等於 Power 方案<b>整整 2 週</b>的額度</li><li>代幣<b>不會過期</b></li><li>雙方各得一份</li></ul>
     </div>
   </div>
   <p class="tip">價格與額度依 Meta 官方說明（2026 年 12 月），各地區與帳號可能不同，以 App 內顯示為準。訂閱需年滿 18 歲。</p>
@@ -223,7 +232,7 @@ document.addEventListener('click', function (e) {
     </tbody>
   </table>
   </div>
-  <p class="tip">以上為各家官網美國售價（2026 年 12 月 10 日查詢），未含稅；台灣售價與方案可能不同，以 App 內顯示為準。Muse 目前台灣還不能訂閱。</p>
+  <p class="tip">以上為各家官網美國售價（2026 年 12 月 10 日查詢），未含稅；台灣售價與方案可能不同，以 App 內顯示為準。Muse 台灣版的訂閱價格以 App 內顯示為準。</p>
 
   <h2 id="reviews">媒體實測怎麼說</h2>
   <div class="mu-quotes">
@@ -237,12 +246,13 @@ document.addEventListener('click', function (e) {
     </figure>
   </div>
 
-  <h2 id="tips">新手使用 5 個建議</h2>
+  <h2 id="tips">新手使用 6 個建議</h2>
   <ol class="mu-tips">
     <li><b>先從低風險的小事開始</b>：訂位、比價、提醒，順手了再交代大事。</li>
     <li><b>權限先給少一點</b>：先連一兩個服務，用得放心再開放更多。</li>
     <li><b>指令講清楚界線</b>：例如「問有沒有位子就好，先不要確認訂位、不要給我的電話」。</li>
     <li><b>每次請你核准都要看</b>：寄信、付款前它會先問你，內容不對就拒絕，再跟它說要改哪裡。</li>
+    <li><b>邀請碼可以分享給朋友</b>：每個人加入後都有自己的邀請碼，可以讓多人使用，每用一次雙方各得 10 億代幣。</li>
     <li><b>定期看它做了什麼</b>：App 裡可以查看活動紀錄和它記住的事，不想被記得的叫它忘掉。</li>
   </ol>
 
@@ -255,6 +265,7 @@ document.addEventListener('click', function (e) {
   </div>
 
   <h2 id="join">3 步驟加入＋兌換邀請碼</h2>
+  <p>每個帳號只能兌換一次邀請碼，記得在加入後就先輸入。</p>
   <div class="mock mu-mock">
     <div class="mu-shot">
       <span class="mu-num">1</span>
@@ -268,7 +279,7 @@ document.addEventListener('click', function (e) {
           <div class="mu-btn ghost">登入</div>
         </div>
       </div>
-      <p class="mock-cap">到 <b>muse.ai/join</b> 或下載 App，用 Facebook、IG 或 Email 登入</p>
+      <p class="mock-cap">到 <b>muse.ai/join</b>，用手機號碼、Email 或 FB／IG／Threads 帳號登入，不用綁信用卡</p>
     </div>
     <span class="arrow">➜</span>
     <div class="mu-shot">
@@ -276,21 +287,21 @@ document.addEventListener('click', function (e) {
       <div class="phone">
         <div class="status">9:41</div>
         <div class="bar"><span class="x">‹</span>設定<span></span></div>
-        <div class="row chev">帳號</div>
+        <div class="row chev hl">一般</div>
         <div class="row chev">連接的服務</div>
         <div class="row chev">記憶</div>
-        <div class="row chev hl">兌換邀請碼</div>
+        <div class="row chev">信箱</div>
         <div class="row chev">隱私與資料</div>
         <div class="spacer"></div>
       </div>
-      <p class="mock-cap">48 小時內打開「<b>設定</b>」→「<b>兌換邀請碼</b>」</p>
+      <p class="mock-cap">48 小時內打開「<b>設定</b>」→「<b>一般</b>」→「<b>兌換邀請代碼</b>」</p>
     </div>
     <span class="arrow">➜</span>
     <div class="mu-shot">
       <span class="mu-num">3</span>
       <div class="phone">
         <div class="status">9:41</div>
-        <div class="bar"><span class="x">‹</span>兌換邀請碼<span></span></div>
+        <div class="bar"><span class="x">‹</span>兌換邀請代碼<span></span></div>
         <div class="mu-screen">
           <div class="mu-input hl">KRD4FI</div>
           <div class="mu-btn">兌換</div>
@@ -313,9 +324,9 @@ document.addEventListener('click', function (e) {
     </div>
   </section>
 
-  <div class="warn"><strong>目前開放地區</strong>截至 2026 年 12 月初，Muse 已在美國、加拿大、日本、新加坡、墨西哥、澳洲、英國等地開放；<b>台灣目前還沒上架</b>，Meta 也還沒公布時間，請以官方公告為準。登入需要 Meta 帳號（可用 Facebook、Instagram 或 Email 建立）。</div>
+  <div class="note"><strong>🇹🇼 台灣已開放</strong>2026 年 12 月起台灣可以直接使用，不用 VPN，電腦用瀏覽器、手機用 App 都可以。登入需要 Meta 帳號（Facebook、Instagram、Threads 帳號，或用手機號碼、Email 建立）。</div>
 
-  <p class="tip">資料來源：Meta 官方公告〈<a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" rel="noopener">Introducing Muse</a>〉、〈<a href="https://about.fb.com/news/2026/10/introducing-muse-wonder-models/" rel="noopener">Introducing Muse Wonder</a>〉、Meta 說明中心〈<a href="https://www.meta.com/help/subscriptions/1021145227643680/" rel="noopener">About Muse subscriptions</a>〉〈<a href="https://www.meta.com/help/superintelligence/1149305437517250/" rel="noopener">About Muse email addresses</a>〉；價格：<a href="https://chatgpt.com/pricing" rel="noopener">ChatGPT</a>、<a href="https://claude.com/pricing" rel="noopener">Claude</a>、<a href="https://gemini.google/subscriptions/" rel="noopener">Gemini</a> 官方價格頁；評測：<a href="https://www.nytimes.com/wirecutter/reviews/meta-muse-ai-agent-review/" rel="noopener">Wirecutter</a>、<a href="https://www.eesel.ai/blog/meta-muse-agent-review" rel="noopener">eesel AI</a>。</p>
+  <p class="tip">資料來源：Meta 官方公告〈<a href="https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/" rel="noopener">Introducing Muse</a>〉、〈<a href="https://about.fb.com/news/2026/10/introducing-muse-wonder-models/" rel="noopener">Introducing Muse Wonder</a>〉、Meta 說明中心〈<a href="https://www.meta.com/help/subscriptions/1021145227643680/" rel="noopener">About Muse subscriptions</a>〉〈<a href="https://www.meta.com/help/superintelligence/1149305437517250/" rel="noopener">About Muse email addresses</a>〉；價格：<a href="https://chatgpt.com/pricing" rel="noopener">ChatGPT</a>、<a href="https://claude.com/pricing" rel="noopener">Claude</a>、<a href="https://gemini.google/subscriptions/" rel="noopener">Gemini</a> 官方價格頁；台灣開放：<a href="https://www.kocpc.com.tw/archives/706546" rel="noopener">電腦王阿達</a>；評測：<a href="https://www.nytimes.com/wirecutter/reviews/meta-muse-ai-agent-review/" rel="noopener">Wirecutter</a>、<a href="https://www.eesel.ai/blog/meta-muse-agent-review" rel="noopener">eesel AI</a>。</p>
 
     <div class="contact">還有問題？先看<a href="../faq.html">常見問題</a>，或直接截圖傳給我們。</div>
   </article>

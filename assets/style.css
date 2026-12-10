@@ -616,6 +616,14 @@ h2.choose { margin-top: 48px; }
 .mu-badge.no { background: #fdeaea; color: #b3141c; }
 @media (prefers-color-scheme: dark) { .mu-badge.yes { background: #123522; color: #7be0a2; } .mu-badge.no { background: #3a1517; color: #ff8a8f; } }
 
+.mu-tour { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 20px 0 8px; }
+.mu-tour > div { display: flex; flex-direction: column; gap: 6px; padding: 18px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); }
+.mu-tour-ico { font-size: 26px; }
+.mu-tour b { font-size: 17px; }
+.mu-tour span:last-child { color: var(--muted); font-size: 14.5px; }
+.mu-ai small { font-size: 11px; opacity: .8; }
+
+@media (max-width: 960px) { .mu-tour { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 960px) { .mu-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 760px) {
   .mu-quotes { grid-template-columns: 1fr; }
