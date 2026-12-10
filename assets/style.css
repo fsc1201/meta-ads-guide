@@ -644,3 +644,27 @@ h2.choose { margin-top: 48px; }
 .mu-host img { width: 104px; height: 104px; border-width: 4px; }
 .mu-host span { font-size: 16px; line-height: 1.5; }
 @media (max-width: 760px) { .mu-host img { width: 80px; height: 80px; } }
+
+/* 邀請卡：大頭像站在卡片上 */
+.mu-stage { align-self: stretch; min-height: 440px; }
+.mu-stand { position: absolute; right: -6%; bottom: calc(-1 * clamp(24px, 4vw, 44px)); width: min(430px, 112%); z-index: 1;
+  filter: drop-shadow(0 18px 30px rgba(60, 0, 0, .35)); pointer-events: none; }
+.mu-bubble { position: absolute; z-index: 2; max-width: 210px; padding: 10px 14px; border-radius: 16px; font-size: 13.5px; font-weight: 600; line-height: 1.45;
+  color: #fff; background: linear-gradient(135deg, #7b5cff, #c13ad1); box-shadow: 0 10px 24px rgba(0,0,0,.2); }
+.mu-bubble.b1 { left: -4%; top: 8%; border-bottom-right-radius: 4px; }
+.mu-bubble.b2 { left: -8%; top: 46%; border-bottom-left-radius: 4px; }
+.mu-bubble.ok { color: #116b32; background: #e9f9ee; }
+.mu-stage .mu-token { z-index: 2; }
+.mu-stage .mu-token.t1 { left: auto; right: 2%; top: 10%; }
+.mu-stage .mu-token.t2 { right: 30%; top: 0; }
+@media (max-width: 760px) {
+  .mu-stage { min-height: 360px; }
+  .mu-stand { right: 50%; transform: translateX(50%); width: 330px; }
+  .mu-bubble.b1 { left: 0; top: 0; } .mu-bubble.b2 { left: auto; right: 0; top: 30%; }
+}
+.mu-stand { width: min(520px, 125%); right: -10%; }
+.mu-bubble.b1 { left: -10%; top: 4%; }
+.mu-bubble.b2 { left: -18%; top: 40%; }
+.mu-stage .mu-token.t1 { right: 0; top: 2%; }
+.mu-stage .mu-token.t2 { right: 26%; top: -4%; }
+@media (max-width: 760px) { .mu-stand { width: 340px; right: 50%; } .mu-bubble.b1 { left: 0; top: 0; } .mu-bubble.b2 { left: 0; top: 34%; } }
