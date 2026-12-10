@@ -672,3 +672,5 @@ h2.choose { margin-top: 48px; }
 .mu-invite p.mu-limit { margin: -6px 0 16px; font-size: 14px; color: #ffe08a; }
 .mu-invite p.mu-limit b { color: #ffe08a; }
 .mu-invite p.mu-limit { margin: 12px 0 18px; }
+
+.mu-tw-price { margin: -4px 0 8px; font-size: 13px; color: var(--muted); }
