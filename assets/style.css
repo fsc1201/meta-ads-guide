@@ -674,3 +674,14 @@ h2.choose { margin-top: 48px; }
 .mu-invite p.mu-limit { margin: 12px 0 18px; }
 
 .mu-tw-price { margin: -4px 0 8px; font-size: 13px; color: var(--muted); }
+
+.mu-ask { display: grid; grid-template-columns: 1.1fr 1fr; gap: 20px; align-items: center; margin: 16px 0; padding: 22px; border-radius: 20px; background: var(--surface); border: 1px solid var(--line); }
+.mu-ask-chat .mu-me { margin: 0; max-width: none; font-size: 15.5px; line-height: 1.6; }
+.mu-ask-chat .mu-me u { text-decoration: none; background: rgba(255,224,138,.45); border-radius: 4px; padding: 0 2px; }
+.mu-ask-chat small { display: block; margin-top: 6px; color: var(--muted); font-size: 12.5px; }
+.mu-ask-parts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; counter-reset: ap; }
+.mu-ask-parts li { counter-increment: ap; padding: 12px 14px; border-radius: 14px; background: var(--bg); border: 1px solid var(--line); }
+.mu-ask-parts li::before { content: counter(ap); display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: 8px; border-radius: 50%; background: var(--accent); color: #fff; font-size: 12px; font-weight: 800; }
+.mu-ask-parts b { font-size: 15px; } .mu-ask-parts span { display: block; margin-top: 4px; color: var(--muted); font-size: 13.5px; }
+.mu-ask-more { padding-left: 0; list-style: none; } .mu-ask-more li { margin: 8px 0; }
+@media (max-width: 760px) { .mu-ask { grid-template-columns: 1fr; } }
