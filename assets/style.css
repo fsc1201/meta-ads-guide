@@ -668,3 +668,7 @@ h2.choose { margin-top: 48px; }
 .mu-stage .mu-token.t1 { right: 0; top: 2%; }
 .mu-stage .mu-token.t2 { right: 26%; top: -4%; }
 @media (max-width: 760px) { .mu-stand { width: 340px; right: 50%; } .mu-bubble.b1 { left: 0; top: 0; } .mu-bubble.b2 { left: 0; top: 34%; } }
+
+.mu-invite p.mu-limit { margin: -6px 0 16px; font-size: 14px; color: #ffe08a; }
+.mu-invite p.mu-limit b { color: #ffe08a; }
+.mu-invite p.mu-limit { margin: 12px 0 18px; }
