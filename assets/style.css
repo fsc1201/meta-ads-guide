@@ -685,3 +685,6 @@ h2.choose { margin-top: 48px; }
 .mu-ask-parts b { font-size: 15px; } .mu-ask-parts span { display: block; margin-top: 4px; color: var(--muted); font-size: 13.5px; }
 .mu-ask-more { padding-left: 0; list-style: none; } .mu-ask-more li { margin: 8px 0; }
 @media (max-width: 760px) { .mu-ask { grid-template-columns: 1fr; } }
+.mu-partners{list-style:none;padding:0;margin:12px 0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.mu-partners li{background:#fff;border:1px solid #f0dede;border-radius:14px;padding:14px 16px}
+.mu-partners b{display:block;margin-bottom:4px}.mu-partners span{color:#555;font-size:.95em;line-height:1.5}
