@@ -634,3 +634,8 @@ h2.choose { margin-top: 48px; }
   .mu-arrow { display: none; }
   .mu-mock .arrow { transform: rotate(90deg); }
 }
+
+.mu-avatar { flex: none; width: 30px; height: 30px; border-radius: 50%; object-fit: cover; background: #fff; }
+.mu-host { display: flex; align-items: center; gap: 12px; margin: 14px 0 0; }
+.mu-host img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; background: #fff; border: 3px solid rgba(255,255,255,.85); box-shadow: 0 6px 16px rgba(0,0,0,.18); }
+.mu-host span { font-size: 15px; opacity: .95; }
